@@ -1,0 +1,627 @@
+id,question,should_answer,expected_topic,actual_topic,pass,latency_seconds,answer,context
+1,What is the Texas Medicaid resource limit for one person?,True,resources,resources,True,6.22,"The Texas Medicaid resource limit for one person is $2,000 in countable resources.
+
+Texas HHSC makes the official eligibility determination.","Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds.
+
+---
+
+Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt."
+2,What is the Texas Medicaid resource limit for a couple?,True,resources,resources,True,3.17,"The Texas Medicaid resource limit for a couple is $3,000.
+
+Texas HHSC makes the official eligibility determination.","Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds.
+
+---
+
+Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services."
+3,What is the maximum monthly income for one person?,True,income_limits,income_limits,True,2.56,"The maximum monthly income for one person is $2,982.
+
+Texas HHSC makes the official eligibility determination.","Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services.
+
+---
+
+Other Eligibility Requirements
+Nursing Facility
+Be 65 or older or meet SSA’s definition of disability.
+Meet medical necessity criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Live in a Medicaid-contracted long-term care facility for at least 30 consecutive days."
+4,What is the maximum monthly income for a couple?,True,income_limits,income_limits,True,2.2,"The maximum monthly income for a couple is $5,964.
+
+Texas HHSC makes the official eligibility determination.","Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services.
+
+---
+
+Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds."
+5,"For Texas Medicaid, what does countable income mean?",True,countable_income,countable_income,True,13.77,"Countable income means the amount of a client's income after all exemptions and exclusions, as defined in Texas HHSC policy E-1210.
+
+Texas HHSC makes the official eligibility determination.","E-1210 Other Terms
+Countable income
+— The amount of a client's income after all exemptions and exclusions.
+
+---
+
+E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services."
+6,What counts as income for Texas Medicaid?,True,income_limits,general_income,False,7.71,"For Texas Medicaid, income includes anything received in cash or in kind that can be used to meet needs for food and shelter, such as:
+
+- Social Security benefits  
+- Certain veteran's benefits  
+- Private pensions  
+- Interest or dividends  
+- Royalty and rental payments  
+- Federal employee annuities  
+- Railroad benefits  
+- State or local retirement benefits  
+- Gifts or contributions  
+- Earnings and wages  
+
+Income is counted in the month it is received and is typically assessed on a monthly basis. The maximum gross monthly income limits are $2,982 for an individual and $5,964 for a couple. Note that the income of parents and spouses is not considered when determining eligibility.
+
+Texas HHSC makes the official eligibility determination.","E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services."
+7,Is a bank account considered a resource?,True,resources,resources,True,8.98,"Yes, a bank account is considered a resource under Texas Medicaid long-term care policy.
+
+Relevant rule: Bank accounts and certificates of deposit (CDs) are listed as resources.
+
+Texas HHSC makes the official eligibility determination.","Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds.
+
+---
+
+E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+E-1210 Other Terms
+Income of spouse
+— Income considered when one member of a couple is institutionalized. Income paid to one spouse is considered to be the income of that spouse, unless a fair hearings process establishes otherwise, or the payor provides evidence that the income is augmented for a spouse, such as
+VA
+benefits. Income from community property paid to only one spouse is considered the income of that spouse regardless of state law governing community property or division of marital property. (Consult the regional attorney about ownership of income from a trust.)"
+8,Is one vehicle excluded from countable resources?,True,resources,resources,True,5.16,"One vehicle is excluded from countable resources, regardless of value.
+
+Texas HHSC makes the official eligibility determination.","Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds.
+
+---
+
+E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+E-1210 Other Terms
+Income of spouse
+— Income considered when one member of a couple is institutionalized. Income paid to one spouse is considered to be the income of that spouse, unless a fair hearings process establishes otherwise, or the payor provides evidence that the income is augmented for a spouse, such as
+VA
+benefits. Income from community property paid to only one spouse is considered the income of that spouse regardless of state law governing community property or division of marital property. (Consult the regional attorney about ownership of income from a trust.)"
+9,Can a Texas homestead be excluded from countable resources?,True,resources,resources,True,2.6,"A Texas homestead may be excluded from countable resources if the person plans to return to the homestead. 
+
+Texas HHSC makes the official eligibility determination.","Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds.
+
+---
+
+E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+E-1210 Other Terms
+Income of spouse
+— Income considered when one member of a couple is institutionalized. Income paid to one spouse is considered to be the income of that spouse, unless a fair hearings process establishes otherwise, or the payor provides evidence that the income is augmented for a spouse, such as
+VA
+benefits. Income from community property paid to only one spouse is considered the income of that spouse regardless of state law governing community property or division of marital property. (Consult the regional attorney about ownership of income from a trust.)"
+10,What are the age or disability requirements for nursing facility Medicaid?,True,nursing_requirements,nursing_requirements,True,3.04,"To qualify for nursing facility Medicaid in Texas, a person must be 65 or older or meet the Social Security Administration’s (SSA) definition of disability.
+
+Texas HHSC makes the official eligibility determination.","Other Eligibility Requirements
+Nursing Facility
+Be 65 or older or meet SSA’s definition of disability.
+Meet medical necessity criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Live in a Medicaid-contracted long-term care facility for at least 30 consecutive days.
+
+---
+
+Home and Community-Based Services
+Be 65 or older or meet SSA’s definition of disability.
+Meet nursing facility medical criteria or
+ICF/IID
+-RC level of care criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Have an approved plan of care within the cost ceiling.
+Meet waiver requirements.
+Co-payment
+A recipient may be required to pay a co-payment based on income in certain situations.
+
+---
+
+Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages"
+11,Does a person have to be a Texas resident for nursing facility Medicaid?,True,nursing_requirements,nursing_requirements,True,3.33,"Yes, a person must be a resident of Texas to qualify for nursing facility Medicaid. According to the policy, applicants must be a resident of Texas and a U.S. citizen or alien with approved status.
+
+Texas HHSC makes the official eligibility determination.","Other Eligibility Requirements
+Nursing Facility
+Be 65 or older or meet SSA’s definition of disability.
+Meet medical necessity criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Live in a Medicaid-contracted long-term care facility for at least 30 consecutive days.
+
+---
+
+Home and Community-Based Services
+Be 65 or older or meet SSA’s definition of disability.
+Meet nursing facility medical criteria or
+ICF/IID
+-RC level of care criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Have an approved plan of care within the cost ceiling.
+Meet waiver requirements.
+Co-payment
+A recipient may be required to pay a co-payment based on income in certain situations.
+
+---
+
+Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds."
+12,What are the basic requirements for Home and Community-Based Services?,True,hcbs,hcbs,True,6.45,"To qualify for Home and Community-Based Services, a person must:
+- Be 65 or older or meet the Social Security Administration’s definition of disability.
+- Meet nursing facility medical criteria or ICF/IID-RC level of care criteria.
+- Be a resident of Texas and a U.S. citizen or an alien with approved status (such as a legalized or permanent resident alien).
+- Have an approved plan of care within the cost ceiling.
+- Meet waiver requirements.
+
+Texas HHSC makes the official eligibility determination.","Home and Community-Based Services
+Be 65 or older or meet SSA’s definition of disability.
+Meet nursing facility medical criteria or
+ICF/IID
+-RC level of care criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Have an approved plan of care within the cost ceiling.
+Meet waiver requirements.
+Co-payment
+A recipient may be required to pay a co-payment based on income in certain situations.
+
+---
+
+Other Eligibility Requirements
+Nursing Facility
+Be 65 or older or meet SSA’s definition of disability.
+Meet medical necessity criteria.
+Be a resident of Texas and a U.S. citizen or alien with approved status such as a legalized or permanent resident alien.
+Live in a Medicaid-contracted long-term care facility for at least 30 consecutive days.
+
+---
+
+Resources — Maximum countable resources
+$2,000 Individual
+$3,000 Couple
+What is a resource?
+Bank accounts and certificates of deposit (CDs)
+Real property
+Life insurance policies
+Burial funds
+Individual retirement accounts (IRAs)
+Stocks and bonds
+Oil, gas or mineral rights
+Jewelry and antiques
+Cars and other vehicles
+Boats and recreational vehicles
+What can be excluded?
+A homestead in Texas where the person plans to return.
+Life insurance if the face value is $1,500 or less per insured person.
+Separately identifiable burial funds of $1,500, less any excluded life insurance or more, if irrevocable, for the applicant and the applicant’s spouse.
+One vehicle is excluded, regardless of value.
+Protected resources amount for a spouse in the community
+$32,532 minimum to $162,660 maximum, excluding value of homestead, household goods, personal goods, one car and burial funds."
+13,What does Texas Medicaid mean by income?,True,general_income,general_income,True,7.78,"Texas Medicaid defines income as anything a person receives in cash or in kind that can be used to meet their needs for food and shelter. This includes cash, property, or services that can be applied directly or through sale or conversion to meet basic needs. Income is generally counted on a monthly basis and includes items such as Social Security benefits, private pensions, wages, interest, dividends, rental payments, and gifts.
+
+For eligibility, the maximum gross monthly income limits are:
+- $2,982 for an individual,
+- $5,964 for a couple.
+
+Note that the income of parents and spouses is not considered when determining eligibility.
+
+Texas HHSC makes the official eligibility determination.","E-1200, General Income
+Body
+Revision 09-4; Effective December 1, 2009
+A person is eligible for Medicaid if the person:
+is aged, blind or disabled;
+meets the income and resource limits; and
+meets all other requirements for the specific MEPD program.
+This chapter covers treatment of income to budget to determine eligibility and, if applicable, co-payment. Treatment of budgets is covered in other chapters.
+For purposes of Medicaid, income is anything a person receives in cash or in kind that can be used to meet the person’s needs for food and shelter. It is the receipt of any property or service a person can apply, either directly or by sale or conversion, to meet basic needs for food and shelter. Income is normally counted on a monthly basis; not all income goes into the budget to determine eligibility and the co-payment.
+The receipt of a payment – in the form of cash, property, or service – is income in the month of receipt and a resource as of 12:01 a.m. on the first day of the month after receipt.
+
+---
+
+Income — Maximum gross monthly income
+$2,982 Individual
+$5,964 Couple
+Note
+: The income of parents and spouses is not considered for determining eligibility.
+What counts as income?
+Social Security benefits
+Certain veteran's benefits
+Private pensions
+Interest or dividends
+Royalty and rental payments
+Federal employee annuities
+Railroad benefits
+State or local retirement benefits
+Gifts or contributions
+Earnings and wages
+
+---
+
+Co-payment
+Individual
+— Total gross income, less $75 for personal needs.
+Individual with a spouse in the community
+— Total gross couple income, less:
+$75 for personal needs;
+amount up to $4,066.50 for community spouse; and
+certain amount for dependents living with community spouse.
+Couple
+— Total gross income, less $150 for personal needs.
+Note:
+Certain other expenses may be deducted if the person meets program policy requirements. These expenses may include health insurance premiums, guardianship fees and incurred medical expenses if the Medicaid program does not cover direct payment for the services."
+14,What is the California Medicaid resource limit for one person?,False,,,True,1.54,I could not determine that from the available Texas HHSC policy.,
+15,Does Texas Medicaid pay for dental implants?,False,,,True,1.43,I could not determine that from the available Texas HHSC policy.,
