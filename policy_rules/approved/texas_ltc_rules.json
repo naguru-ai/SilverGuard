@@ -1,0 +1,73 @@
+{
+  "rules": [
+    {
+      "rule_id": "TX-LTC-INCOME-IND",
+      "version": 1,
+      "name": "Individual monthly income limit",
+      "rule_type": "numeric_max",
+      "attribute": "monthly_income",
+      "operator": "<=",
+      "value": 2982,
+      "unit": "USD/month",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_document": "Appendix XII",
+      "source_section": "Income — Maximum gross monthly income",
+      "human_approved": true
+    },
+    {
+      "rule_id": "TX-LTC-RESOURCE-IND",
+      "version": 1,
+      "name": "Individual countable resource limit",
+      "rule_type": "numeric_max",
+      "attribute": "countable_resources",
+      "operator": "<=",
+      "value": 2000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_document": "Appendix XII",
+      "source_section": "Resources — Maximum countable resources",
+      "human_approved": true
+    },
+    {
+      "rule_id": "TX-LTC-AGE-DISABILITY",
+      "version": 1,
+      "name": "Age or disability requirement",
+      "rule_type": "age_or_disability",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_document": "Appendix XII",
+      "source_section": "Other Eligibility Requirements",
+      "human_approved": true
+    },
+    {
+      "rule_id": "TX-LTC-RESIDENCY",
+      "version": 1,
+      "name": "Texas residency requirement",
+      "rule_type": "boolean_true",
+      "attribute": "texas_resident",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_document": "Appendix XII",
+      "source_section": "Other Eligibility Requirements",
+      "human_approved": true
+    },
+    {
+      "rule_id": "TX-LTC-MEDICAL-NECESSITY",
+      "version": 1,
+      "name": "Medical necessity requirement",
+      "rule_type": "external_review",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_document": "Appendix XII",
+      "source_section": "Other Eligibility Requirements",
+      "human_approved": true
+    }
+  ]
+}

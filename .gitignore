@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 .DS_Store
 /evaluation_results.csv
+traces/*.jsonl
+
+# Week 3 LangGraph runtime persistence
+*.db
+*.db-shm
+*.db-wal
