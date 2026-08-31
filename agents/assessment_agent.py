@@ -1,12 +1,18 @@
 from typing import Any, Dict
 
-from agent.assessment_flow import (
-    retrieve_assessment_policy,
-    load_assessment_rules,
-    run_assessment_checks,
-)
 from agent.assessment_aggregation import (
     aggregate_assessment,
+)
+from mcp_client.policy_client import (
+    fetch_policy_and_rules,
+)
+from tools.eligibility_match import run_match
+
+
+ASSESSMENT_POLICY_QUESTION = (
+    "What are the Texas Medicaid long-term-care requirements "
+    "for income, countable resources, age or disability, "
+    "Texas residency, and medical necessity?"
 )
 
 
@@ -14,47 +20,50 @@ class AssessmentAgent:
     """
     Specialized policy and eligibility assessment agent.
 
-    AI responsibility:
-        Policy retrieval/reranking.
+    MCP responsibility:
+        Retrieve authoritative policy evidence and approved
+        executable rules through the SilverGuard MCP server.
 
     Deterministic responsibility:
-        Approved rules, calculations, and aggregation.
+        Execute rules and aggregate the assessment locally.
     """
 
     name = "assessment_agent"
 
-    def run(self, state: Dict[str, Any]) -> Dict[str, Any]:
+    def run(
+        self,
+        state: Dict[str, Any],
+    ) -> Dict[str, Any]:
 
         if not state.get("profile_confirmed"):
             raise ValueError(
                 "Assessment Agent requires a confirmed profile."
             )
 
-        working_state = dict(state)
+        # ---------------------------------
+        # MCP tool access with one retry
+        # ---------------------------------
 
-        # Policy retrieval with one retry.
+        mcp_result = None
         last_error = None
-        policy_update = None
 
         for attempt in range(2):
             try:
-                policy_update = (
-                    retrieve_assessment_policy(
-                        working_state
-                    )
+                mcp_result = fetch_policy_and_rules(
+                    question=ASSESSMENT_POLICY_QUESTION,
                 )
 
-                policy_update["retry_count"] = attempt
-                policy_update["tool_error"] = None
+                retry_count = attempt
                 break
 
             except Exception as exc:
                 last_error = str(exc)
 
-        if policy_update is None:
+        if mcp_result is None:
             return {
                 "retrieved_policy": [],
                 "policy_supported": False,
+                "active_rules": [],
                 "tool_error": last_error,
                 "retry_count": 1,
                 "needs_human_review": True,
@@ -63,38 +72,66 @@ class AssessmentAgent:
                 "next_action": "human_handoff",
             }
 
-        working_state.update(policy_update)
+        policy = mcp_result["policy"]
+        rules = mcp_result["rules"]
 
-        if not working_state.get(
-            "policy_supported"
-        ):
+        if not policy.get("supported"):
             return {
-                **policy_update,
+                "retrieved_policy":
+                    policy.get(
+                        "reranked_matches",
+                        [],
+                    ),
+                "policy_supported": False,
+                "active_rules": rules,
+                "tool_error": None,
+                "retry_count": retry_count,
                 "needs_human_review": True,
                 "assessment_status":
                     "human_review_required",
                 "next_action": "human_handoff",
             }
 
-        rules_update = load_assessment_rules(
-            working_state
-        )
-        working_state.update(rules_update)
+        # ---------------------------------
+        # Deterministic local execution
+        # ---------------------------------
 
-        checks_update = run_assessment_checks(
-            working_state
-        )
-        working_state.update(checks_update)
+        profile = {
+            "state": state.get("state"),
+            "age": state.get("age"),
+            "monthly_income":
+                state.get("monthly_income"),
+            "countable_resources":
+                state.get("countable_resources"),
+            "care_type":
+                state.get("care_type"),
+            "disability_status":
+                state.get("disability_status"),
+            "texas_resident":
+                state.get("texas_resident"),
+        }
 
-        aggregate_update = aggregate_assessment(
-            working_state["requirements_result"]
+        requirements = run_match(
+            profile=profile,
+            rules=rules,
+        )
+
+        aggregate = aggregate_assessment(
+            requirements
         )
 
         return {
-            **policy_update,
-            **rules_update,
-            **checks_update,
-            **aggregate_update,
+            "retrieved_policy":
+                policy.get(
+                    "reranked_matches",
+                    [],
+                ),
+            "policy_supported": True,
+            "active_rules": rules,
+            "requirements_result": requirements,
+            "tool_error": None,
+            "retry_count": retry_count,
+            **aggregate,
             "next_action": "review_assessment",
         }
 
