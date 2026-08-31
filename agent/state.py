@@ -51,3 +51,6 @@ class SilverGuardAgentState(TypedDict):
     assessment_status: Optional[str]
     assessment_summary: Optional[str]
     next_steps: List[str]
+    review_status: Optional[str]
+    review_notes: List[str]
+    agent_path: List[str]
