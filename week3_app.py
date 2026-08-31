@@ -4,7 +4,7 @@ import uuid
 import streamlit as st
 from langgraph.types import Command
 
-from agent.full_graph import silverguard_graph
+from agent.multi_agent_graph import multi_agent_graph as silverguard_graph
 
 
 st.set_page_config(
@@ -45,6 +45,9 @@ def reset_ui(case_id=None):
 if "case_id" not in st.session_state:
     reset_ui()
 
+if st.session_state.get("case_message"):
+    st.success(st.session_state["case_message"])
+
 
 # ---------------------------------
 # Sidebar: case management
@@ -57,6 +60,9 @@ with st.sidebar:
 
     if st.button("Start New Case"):
         reset_ui()
+        st.session_state.case_message = (
+            f"New case {st.session_state.case_id} started successfully."
+        )
         st.rerun()
 
     st.divider()
@@ -71,7 +77,9 @@ with st.sidebar:
     if st.button("Resume Case"):
         requested_case_id = resume_case_id.strip()
 
-        if requested_case_id:
+        if not requested_case_id:
+            st.warning("Please enter a Case ID to resume.")
+        else:
             resume_config = {
                 "configurable": {
                     "thread_id": requested_case_id
@@ -112,6 +120,9 @@ with st.sidebar:
                             }
                         )
 
+                    st.session_state.case_message = (
+                        f"Case {requested_case_id} resumed successfully."
+                    )
                     st.rerun()
 
                 else:
@@ -170,10 +181,13 @@ if result:
                     type="primary",
                     width="stretch",
                 ):
-                    resumed = silverguard_graph.invoke(
-                        Command(resume="confirm"),
-                        config=config,
-                    )
+                    with st.spinner(
+                        "Running the preliminary assessment..."
+                    ):
+                        resumed = silverguard_graph.invoke(
+                            Command(resume="confirm"),
+                            config=config,
+                        )
 
                     st.session_state.latest_result = resumed
 
@@ -194,10 +208,13 @@ if result:
                     "Edit",
                     width="stretch",
                 ):
-                    resumed = silverguard_graph.invoke(
-                        Command(resume="edit"),
-                        config=config,
-                    )
+                    with st.spinner(
+                        "Preparing the profile for editing..."
+                    ):
+                        resumed = silverguard_graph.invoke(
+                            Command(resume="edit"),
+                            config=config,
+                        )
 
                     st.session_state.latest_result = resumed
 
@@ -291,10 +308,13 @@ if user_message:
         ],
     }
 
-    result = silverguard_graph.invoke(
-        graph_input,
-        config=config,
-    )
+    with st.spinner(
+        "SilverGuard is reviewing your information..."
+    ):
+        result = silverguard_graph.invoke(
+            graph_input,
+            config=config,
+        )
 
     st.session_state.latest_result = result
 
